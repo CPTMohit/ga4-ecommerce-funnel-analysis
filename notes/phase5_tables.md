@@ -28,7 +28,7 @@ Expected Phase 3 totals: `(61252, 12538, 5034, 2856)`
 
 ---
 
-## 3. Major Finding from the Daily Trend: `add_to_cart` Tracking Artifact Before Nov 25
+## 3. Major Finding from the Daily Trend: Likely `add_to_cart` Tracking Problem Before Nov 25
 
 Inspecting `funnel_daily_trend` revealed a sharp jump right around `2020-11-25` / `2020-11-26`:
 - `2020-11-24`: `view_item=898`, `add_to_cart=65` (**7.24%**)
@@ -56,6 +56,6 @@ Inspecting `funnel_daily_trend` revealed a sharp jump right around `2020-11-25` 
 | **Total** | **9,715** | **4,058** | — | **4,419** |
 
 **What this means:**
-- Before `2020-11-25`, **85.79%** of users who began checkout had **no `add_to_cart` event recorded** — strong evidence of an incomplete `add_to_cart` tracking rollout before Nov 25 (alongside holiday promo demand starting on Thanksgiving/Black Friday).
-- After `2020-11-25`, missing `add_to_cart` fell sharply to **18.58%–22.94%** — still a real ~1-in-5 tracking/flow gap worth auditing!
-- Even in the cleaner post-holiday baseline (`2020-12-21` to `2021-01-31`), **`view_item → add_to_cart` is only 19.09%**, confirming it remains the biggest drop-off step by volume and rate.
+- Before `2020-11-25`, **85.79%** of users who began checkout had **no `add_to_cart` event recorded** — pointing to a **likely tracking problem** before Nov 25 (unconfirmed without engineering/tag logs; holiday promo demand also began around Thanksgiving/Black Friday).
+- After `2020-11-25`, missing `add_to_cart` fell sharply to **18.58%–22.94%** — still a ~1-in-5 gap worth auditing.
+- Even in the **later period** (`2020-12-21` to `2021-01-31`, which should not be treated as fully clean data), **`view_item → add_to_cart` is only 19.09%**, so it remains the biggest drop-off step by volume and rate.

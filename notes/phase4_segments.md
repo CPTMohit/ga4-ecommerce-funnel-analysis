@@ -64,7 +64,7 @@ Expected totals from Phase 3 (`sql/03_funnel.sql`): `(61,252, 12,538, 5,034, 2,8
 | `(data deleted) / referral` | 1 | 0 (0.00%) | 0 (0.00%) | 0 (0.00%) | 0.00% |
 
 **Takeaway:**
-- `google / organic` (33.0% of viewers) and `google / cpc` (paid search) both lag on `view→cart` (`19.45%` and `19.15%`) relative to `(direct) / (none)` (`20.93%`).
+- `google / organic` (33.0% of viewers) and `google / cpc` (paid search) sit slightly below `(direct) / (none)` on `view→cart` (`19.45%` and `19.15%` vs. `20.93%`). That difference is **small and observational** — not proof that search traffic underperforms.
 - `shop.googlemerchandisestore.com / referral` converts highest among non-redacted channels (`5.75%`), which looks like a **self-referral** (worth checking cross-domain / referral exclusion settings!).
 - `(data deleted) / (data deleted)` converts at `7.72%` — because it's redacted, do **not** treat it as an actionable marketing channel.
 
